@@ -1,0 +1,14 @@
+{
+  "name": "shirinlik-bot",
+  "version": "1.0.0",
+  "description": "Shirinliklar zavodi — to'liq Telegram bot (Admin + Agent)",
+  "main": "bot.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node --watch bot.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
